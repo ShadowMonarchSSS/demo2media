@@ -1,0 +1,156 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    background-color:antiquewhite;
+
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:800px;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    font-size:10px;
+}
+
+li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    font-style: italic;
+    font-weight: bolder;
+}
+
+h1 {
+    font-family: sans-serif;
+    font-size: x-large;
+}
+
+h3 {
+    font-family: sans-serif;
+    width:120px;
+}
+
+.access {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:600px;
+}
+h3 {
+    width:230px;
+    font-size: larger;
+}
+
+.undertop {
+    background-color: aliceblue;
+}
+.ll {
+    display: flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 1200px) {
+    .top {
+        gap: 400px;
+    }
+    .access {
+        gap: 300px;
+    }
+    .search {
+        gap: 500px !important;
+    }
+    .results {
+        gap: 500px !important;
+    }
+    .images, section[style*="gap:190px"] {
+        gap: 100px !important;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .top {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .access {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .search {
+        flex-direction: column !important;
+        gap: 20px !important;
+    }
+    .results {
+        flex-direction: column !important;
+        gap: 20px !important;
+    }
+    .images, section[style*="gap:190px"] {
+        flex-direction: column !important;
+        gap: 40px !important;
+    }
+    .row input {
+        width: 250px !important;
+    }
+    .box-item, .box {
+        width: 90%;
+        margin: 0 auto;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .top {
+        gap: 15px;
+    }
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .access {
+        gap: 20px;
+    }
+    .row input {
+        width: 200px !important;
+    }
+    .undertop {
+        padding: 15px;
+    }
+    .box-item, .box {
+        width: 100%;
+    }
+    .rr {
+        text-align: center;
+    }
+    .rr div {
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+    .search button {
+        width: 100% !important;
+        margin: 5px 0;
+    }
+}
+
+
